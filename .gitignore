@@ -1,0 +1,16 @@
+# Dependencies & virtualenvs
+node_modules/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build & runtime outputs
+frontend/dist/
+backend/*.db
+*.log
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
