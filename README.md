@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LeaveEase · PSG iTech
 
 Paperless, mobile-first leave and permission approval app replacing handwritten letters and 20–30 minute campus queues at **PSG iTech**.
@@ -25,3 +26,7 @@ Paperless, mobile-first leave and permission approval app replacing handwritten 
 - **Signed PDF & Security Gate**: Download PDF with digital signatures & QR code; public `/gate` page returns **Valid**, **Expired**, or **Not approved**.
 - **Admin / Office**: Searchable table, CSV & PDF exports, Recharts analytics, configurable routing rules.
 - **Offline / Weak Internet**: Installable PWA with cached shell and queued request auto-sync.
+=======
+# LeaveEase_DT_PROJECT
+Leave ease project
+>>>>>>> 064102b9b9ff62ba302106957f2132743af42d6f
