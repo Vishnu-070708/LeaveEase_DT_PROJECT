@@ -1,0 +1,17 @@
+{
+  "name": "LeaveEase · PSG iTech",
+  "short_name": "LeaveEase",
+  "description": "Fast, paperless leave and permission approval for PSG iTech.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#D97757",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
